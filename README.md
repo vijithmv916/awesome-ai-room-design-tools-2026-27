@@ -70,6 +70,7 @@ Restyle a room from a photo: new furniture, colors, materials and layout while k
 - [NewArc](https://www.newarc.ai/) ★ 3.8 - Sketch-to-render for architects and designers.
 - [RoomCalm](https://roomcalm.com/) ★ 3.7 - Try a redesign without signing up.
 - [Dehome](https://dehome.ai/) ★ 3.6 - Credit-based room renders.
+- [Klarviz](https://klarviz.app) ★ 3.9 - Room and garden renovation from one photo: type the change, get a photorealistic before/after rendering instantly.
 
 ---
 
@@ -92,6 +93,7 @@ Change siding, roof, paint, windows, doors and lighting on a photo of your house
 - [CreateLevel](https://www.createlevel.com/use/garden-design) ★ 4.2 - Garden, [patio](https://www.createlevel.com/patio-design-ai) and [pool](https://www.createlevel.com/pool-design-ai) design from a photo of your yard.
 - [DecorAI](https://decorai.io/) ★ 4.1 - Garden and backyard redesign alongside interiors.
 - [Neighborbrite](https://neighborbrite.com/) ★ 4.0 - AI garden and front-yard ideas focused on planting.
+- [Klarviz](https://klarviz.app) ★ 4.0 - Photorealistic before/after visualizations of room and garden renovation from an uploaded photo and text prompt.
 
 ---
 
